@@ -1,1 +1,1 @@
-github
+print("你好")
